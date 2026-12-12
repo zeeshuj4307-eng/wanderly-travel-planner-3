@@ -1,0 +1,6 @@
+node_modules/
+integrations/gemini-crewai-travelplanner/.venv/
+integrations/gemini-crewai-travelplanner/ui.log
+integrations/gemini-crewai-travelplanner/api.log
+.freebuff/
+*.log
