@@ -1,0 +1,28 @@
+{
+  "name": "wanderly-travel-planner",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI travel planning and booking simulator with a proximity-ranked hotel engine. Offline-first.",
+  "scripts": {
+    "dev": "concurrently -n api,web -c magenta,cyan \"node --watch server/index.js\" \"vite\"",
+    "dev:api": "node --watch server/index.js",
+    "dev:web": "vite",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "concurrently": "^10.1.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.2"
+  }
+}
